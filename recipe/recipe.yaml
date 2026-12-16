@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: etcd
-  version: "3.7.4"
+  version: "3.7.5"
 
 package:
   name: etcd
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/etcd-io/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: b0282ec3148c7cb379ac345efd92d7bc06888f656e6f0902c75918a65d796a76
+  sha256: 72b30c41368ccc58560e7daee3069becdfad57c1923c85a1025d79bf424ef60f
 
 build:
   number: 0
